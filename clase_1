@@ -1,0 +1,38 @@
+#Primer print
+print('hola talento tech 2025!!')
+
+# Este es un simple programa de Phyton    
+
+# Imprimir un mensaje en la pantalla 
+print("Hola, mundo")
+
+# Definir una variable
+nombre= "guido"
+
+# Usar la variable en una frase
+print (f"hola,{nombre}, bienvenido a Phytn")
+
+#Definir dos variables
+nombre= "Oswaldo"
+apellido= "Silva"
+
+# Uso de la variable
+print (f"hola,{nombre} {apellido},  bienvenido a Phyton")
+
+#Primer condicional if
+if 5 > 2:
+  print("Cinco es mayor a 2!")
+
+x, y, z="Azul", "Rojo", "Verde"
+print(x,y,z)
+print(x)
+print(y)
+print(z)
+
+x = "El coche es de color rojo"
+print(x)
+
+x= "El coche "
+y= "es de "
+z= "color rojo"
+print(x+y+z)
